@@ -14,3 +14,9 @@ for winter wheat in Lower Saxony, Germany.
 conda env create -f environment.yml
 conda activate s2-wheat
 ```
+
+## Usage
+Check access to the Sentinel-2 archive and list available scenes:
+```bash
+python scripts/check_stac_access.py
+```
