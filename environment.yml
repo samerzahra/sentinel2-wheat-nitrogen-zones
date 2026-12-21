@@ -1,0 +1,8 @@
+# Conda environment for the Sentinel-2 wheat nitrogen zones workflow.
+# New packages are added step by step when an issue needs them.
+name: s2-wheat
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pystac-client
