@@ -68,6 +68,7 @@ cube = odc.stac.load(
 # Keep scale and offset as listed in the STAC metadata. Note: Earth Search pixel values
 # already include the offset, so only the scale is applied later (see #9).
 # Own attribute names, so xarray does not apply them automatically when reading the file.
+for band in BANDS:
     raster = unique_items[0].assets[band].extra_fields.get("raster:bands", [{}])[0]
     cube[band].attrs["reflectance_scale"] = raster.get("scale", 1.0)
     cube[band].attrs["reflectance_offset"] = raster.get("offset", 0.0)
