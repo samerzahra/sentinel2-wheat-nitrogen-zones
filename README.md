@@ -45,3 +45,22 @@ Mask clouds, shadows and field edges, and list usable observations per field:
 ```bash
 python scripts/mask_observations.py
 ```
+
+Calculate NDVI and red-edge indices and plot their time series per field:
+```bash
+python scripts/compute_indices.py
+```
+
+
+## Results (work in progress)
+
+### Index time series 2026
+![Index time series of the five winter wheat fields](results/index_time_series.png)
+
+- NDVI saturates at about 0.9 from mid-May, while the red-edge indices
+  (CIre, MTCI) keep separating the fields until their peak in late May
+  to early June.
+- Within-field variability (10–90 % range) is largest during green-up in April.
+- Earth Search pixel values already include the BOA offset, so only the
+  scale (0.0001) is applied. A plausibility check stops the script if NDVI
+  or NDRE leave the range [−1, 1] (see #9).

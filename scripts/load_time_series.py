@@ -65,7 +65,8 @@ cube = odc.stac.load(
     resampling={"*": "bilinear", "scl": "nearest"},
 )
 
-# Keep scale and offset from the STAC metadata: needed to convert integers to reflectance.
+# Keep scale and offset as listed in the STAC metadata. Note: Earth Search pixel values
+# already include the offset, so only the scale is applied later (see #9).
 # Own attribute names, so xarray does not apply them automatically when reading the file.
 for band in BANDS:
     raster = unique_items[0].assets[band].extra_fields.get("raster:bands", [{}])[0]

@@ -10,3 +10,4 @@ dependencies:
   - geopandas
   - odc-stac
   - netcdf4
+  - matplotlib
