@@ -8,6 +8,15 @@ for winter wheat in Lower Saxony, Germany.
 ## Data
 - **Sentinel-2 Level-2A** (surface reflectance), open and free via the
   [Earth Search STAC API](https://earth-search.aws.element84.com/v1) by Element 84
+- **Field boundaries and crop types**: harmonized field data for Lower Saxony
+  (`de_nds`, edition 2026) by
+  [Fields of the World](https://source.coop/ftw/harmonized-field-data/de_nds).
+  © ML/SLA Niedersachsen (2024), DL-DE-BY-2.0
+  (www.govdata.de/DL-DE-BY-2.0), Daten bearbeitet
+
+## Study area
+The five largest winter wheat fields (crop code 115) in a 5 × 5 km test area
+west of Braunschweig, 8.6–15.1 ha each (`data/fields.gpkg`, EPSG:25832).
 
 ## Setup
 ```bash
@@ -19,4 +28,9 @@ conda activate s2-wheat
 Check access to the Sentinel-2 archive and list available scenes:
 ```bash
 python scripts/check_stac_access.py
+```
+
+Select the study fields from the open field data:
+```bash
+python scripts/select_fields.py
 ```
