@@ -8,3 +8,5 @@ dependencies:
   - pystac-client
   - python-duckdb
   - geopandas
+  - odc-stac
+  - netcdf4
