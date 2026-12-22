@@ -8,6 +8,7 @@ __pycache__/
 
 # Local data (downloaded or derived, not committed)
 data/raw/
+data/processed/
 
 # QGIS helper files for GeoPackages
 *.gpkg-wal
