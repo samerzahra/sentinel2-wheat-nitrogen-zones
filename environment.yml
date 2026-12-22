@@ -7,3 +7,4 @@ dependencies:
   - python=3.12
   - pystac-client
   - python-duckdb
+  - geopandas
