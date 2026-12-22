@@ -4,3 +4,11 @@ __pycache__/
 
 # Editor settings
 .vscode/
+
+
+# Local data (downloaded or derived, not committed)
+data/raw/
+
+# QGIS helper files for GeoPackages
+*.gpkg-wal
+*.gpkg-shm

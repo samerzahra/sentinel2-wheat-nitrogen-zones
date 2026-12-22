@@ -34,3 +34,9 @@ Select the study fields from the open field data:
 ```bash
 python scripts/select_fields.py
 ```
+
+Load the Sentinel-2 time series for the study fields
+(saved locally to `data/raw/`, not committed):
+```bash
+python scripts/load_time_series.py
+```
