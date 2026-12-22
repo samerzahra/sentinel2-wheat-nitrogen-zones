@@ -40,3 +40,8 @@ Load the Sentinel-2 time series for the study fields
 ```bash
 python scripts/load_time_series.py
 ```
+
+Mask clouds, shadows and field edges, and list usable observations per field:
+```bash
+python scripts/mask_observations.py
+```
