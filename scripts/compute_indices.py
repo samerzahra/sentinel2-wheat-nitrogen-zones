@@ -7,9 +7,12 @@ Output: data/processed/indices_2026.nc (per-pixel indices, not committed)
 """
 from pathlib import Path
 
+import matplotlib
 import matplotlib.pyplot as plt
 import pandas as pd
 import xarray as xr
+
+matplotlib.use("Agg")  # only save figures to files: no GUI backend (avoids loading Qt)
 
 MASKED = Path("data/processed/s2_l2a_2026_masked.nc")
 OUTPUT = Path("data/processed/indices_2026.nc")
