@@ -85,3 +85,12 @@ python scripts/compute_indices.py
   against aerial images and farm records.
 - **Relative zones:** zones compare areas within each field. Linking them to
   nitrogen supply needs field measurements.
+
+  ### Validation plan
+A field campaign to test the indices and zones is described in
+[docs/validation_plan.md](docs/validation_plan.md). The 68 sampling points
+(45 stratified by zone, 23 on a transect across WW05) are created with:
+
+```bash
+python scripts/make_sampling_points.py
+```
