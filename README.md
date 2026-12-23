@@ -140,6 +140,5 @@ a regular stripe pattern, and run the workflow and the field campaign in the
 - **Code:** MIT License, see [LICENSE](LICENSE).
 
 ## Author
-**Samer Zahra**, agricultural engineer (M.Sc. Crop Science, University of Bonn)
-with a focus on sensor-based crop monitoring and geodata.
+Samer Zahra · M.Sc. Crop Science (University of Bonn), sensor-based crop production and data analysis
 [LinkedIn](https://www.linkedin.com/in/samer-zahra-b0731014a)
