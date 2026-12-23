@@ -10,7 +10,6 @@ dependencies:
   - geopandas
   - odc-stac
   - netcdf4
-  - matplotlib
   - scikit-learn
   - scipy
   - matplotlib-base
