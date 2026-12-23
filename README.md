@@ -46,6 +46,12 @@ Mask clouds, shadows and field edges, and list usable observations per field:
 python scripts/mask_observations.py
 ```
 
+Derive three management zones per field from the CIre time series:
+```bash
+python scripts/make_zones.py
+```
+
+
 Calculate NDVI and red-edge indices and plot their time series per field:
 ```bash
 python scripts/compute_indices.py
@@ -64,3 +70,18 @@ python scripts/compute_indices.py
 - Earth Search pixel values already include the BOA offset, so only the
   scale (0.0001) is applied. A plausibility check stops the script if NDVI
   or NDRE leave the range [−1, 1] (see #9).
+
+  ### Management zones
+![Management zones of the five winter wheat fields](results/zones_map.png)
+
+- **Vigour score:** mean z-score of CIre per pixel relative to its field,
+  over 10–13 usable dates between 15 April and 15 June. Three zones per
+  field with k-means, smoothed with a 3 × 3 majority filter.
+- **Stable patterns:** the mean standard deviation of the z-scores is
+  0.2–0.5, so weak and strong areas were the same on most dates.
+- **Management signals:** several zone borders are straight lines (stripes
+  in WW05, edge bands in WW01 and WW05). They point to effects such as
+  fertiliser spreading or headlands rather than soil, and should be checked
+  against aerial images and farm records.
+- **Relative zones:** zones compare areas within each field. Linking them to
+  nitrogen supply needs field measurements.
