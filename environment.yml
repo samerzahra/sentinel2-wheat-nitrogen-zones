@@ -11,3 +11,5 @@ dependencies:
   - odc-stac
   - netcdf4
   - matplotlib
+  - scikit-learn
+  - scipy
